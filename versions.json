@@ -1,0 +1,26 @@
+{
+  "version": "0.9.0-beta.1",
+  "build": 22,
+  "date": "2026-12-03",
+  "notes": [
+    "Diapos : présentations complètes (rotation, groupes, tableaux, transitions, animations, mode orateur avec écran public), PowerPoint et OpenDocument, export PDF, images et vidéo.",
+    "Tableur : hauteur des lignes, texte à la ligne, graphiques empilés, tableau croisé, PDF aux vraies polices.",
+    "Texte : enregistrement OpenDocument, styles du document, zones en colonnes.",
+    "PDF : la police d'origine est gardée quand on modifie un texte, vos propres polices, listes déroulantes et boutons d'option, mot de passe, signature au format européen PAdES datée par un service d'horodatage.",
+    "Tableaux copiés d'un atelier à l'autre, 16 modèles de documents, aide intégrée, sauvegarde de vos données, signalement des problèmes.",
+    "Version bêta : merci de signaler tout problème avec le bouton en forme de bulle.",
+    "Bouton « Accueil » dans chaque atelier : si le document n'est pas enregistré, Plumelia le rappelle et propose de l'enregistrer avant de revenir à l'accueil.",
+    "Lecteur PDF intégrable dans d'autres outils (CRM, ERP…), avec son kit d'intégration.",
+    "Licence : Plumelia s'active avec une clé (une connexion la première fois), puis fonctionne hors ligne ; l'appareil se libère depuis « À propos ».",
+    "Applications Android et Windows : toute la suite embarquée, ouverture directe de vos fichiers, enregistrement à l'emplacement de votre choix, mises à jour proposées dans l'application.",
+    "Protection renforcée : code publié rendu difficile à lire, et horodatage des signatures PDF réservé aux licences actives (vérifié par le serveur)."
+  ],
+  "android": {
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-22/Plumelia.apk",
+    "sha256": "2dd163d215fd53c6fdaca16fe09982e7393fd657075108a53ee9773125fd6350"
+  },
+  "windows": {
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-22/Plumelia-installation.exe",
+    "sha256": "e905c5b7d56b348f1e3dfc1c1c967117f39cc632c7fbf7d74c519168c9e77347"
+  }
+}
