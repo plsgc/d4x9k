@@ -1,7 +1,7 @@
 {
   "version": "0.9.0-beta.1",
-  "build": 22,
-  "date": "2026-12-03",
+  "build": 35,
+  "date": "2026-12-04",
   "notes": [
     "Diapos : présentations complètes (rotation, groupes, tableaux, transitions, animations, mode orateur avec écran public), PowerPoint et OpenDocument, export PDF, images et vidéo.",
     "Tableur : hauteur des lignes, texte à la ligne, graphiques empilés, tableau croisé, PDF aux vraies polices.",
@@ -16,11 +16,11 @@
     "Protection renforcée : code publié rendu difficile à lire, et horodatage des signatures PDF réservé aux licences actives (vérifié par le serveur)."
   ],
   "android": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-22/Plumelia.apk",
-    "sha256": "2dd163d215fd53c6fdaca16fe09982e7393fd657075108a53ee9773125fd6350"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-35/Plumelia.apk",
+    "sha256": "597a2dac140f71db135a7040b8ac9f71e575b7905d656eebba87fdbfdb151017"
   },
   "windows": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-22/Plumelia-installation.exe",
-    "sha256": "e905c5b7d56b348f1e3dfc1c1c967117f39cc632c7fbf7d74c519168c9e77347"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-35/Plumelia-installation.exe",
+    "sha256": "592db87a70e3fe5f1b500133151afd5a967e5f67e7034bc00f06ac0de969e0e4"
   }
 }
