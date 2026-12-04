@@ -1,6 +1,6 @@
 {
   "version": "0.9.0-beta.1",
-  "build": 35,
+  "build": 46,
   "date": "2026-12-04",
   "notes": [
     "Diapos : présentations complètes (rotation, groupes, tableaux, transitions, animations, mode orateur avec écran public), PowerPoint et OpenDocument, export PDF, images et vidéo.",
@@ -13,14 +13,18 @@
     "Lecteur PDF intégrable dans d'autres outils (CRM, ERP…), avec son kit d'intégration.",
     "Licence : Plumelia s'active avec une clé (une connexion la première fois), puis fonctionne hors ligne ; l'appareil se libère depuis « À propos ».",
     "Applications Android et Windows : toute la suite embarquée, ouverture directe de vos fichiers, enregistrement à l'emplacement de votre choix, mises à jour proposées dans l'application.",
-    "Protection renforcée : code publié rendu difficile à lire, et horodatage des signatures PDF réservé aux licences actives (vérifié par le serveur)."
+    "Protection renforcée : code publié rendu difficile à lire, et horodatage des signatures PDF réservé aux licences actives (vérifié par le serveur).",
+    "Onglets : plusieurs documents ouverts à la fois, même de formats différents ; sur ordinateur (site et Windows), un onglet se détache dans sa propre fenêtre, sur un autre écran ou côte à côte.",
+    "Bouton « Fermer » dans chaque atelier : fermer un document sans quitter Plumelia.",
+    "PDF : un texte modifié garde sa couleur, même dans une ligne de plusieurs couleurs ; 26 polices courantes en plus, dont 10 pour le code.",
+    "Ouverture animée de Plumelia."
   ],
   "android": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-35/Plumelia.apk",
-    "sha256": "597a2dac140f71db135a7040b8ac9f71e575b7905d656eebba87fdbfdb151017"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-46/Plumelia.apk",
+    "sha256": "bf4bf0ce25d32e5549d5ddf6782420bfe9b19f019456e1c8ca75701317ef3994"
   },
   "windows": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-35/Plumelia-installation.exe",
-    "sha256": "592db87a70e3fe5f1b500133151afd5a967e5f67e7034bc00f06ac0de969e0e4"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-46/Plumelia-installation.exe",
+    "sha256": "c81d018293d1d58da1828218bdf858d528ce62b5b4d23e634d64721132b72aeb"
   }
 }
