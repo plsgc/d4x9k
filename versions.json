@@ -1,7 +1,7 @@
 {
   "version": "0.9.0-beta.1",
-  "build": 48,
-  "date": "2026-12-08",
+  "build": 49,
+  "date": "2026-12-12",
   "notes": [
     "Diapos : présentations complètes (rotation, groupes, tableaux, transitions, animations, mode orateur avec écran public), PowerPoint et OpenDocument, export PDF, images et vidéo.",
     "Tableur : hauteur des lignes, texte à la ligne, graphiques empilés, tableau croisé, PDF aux vraies polices.",
@@ -25,14 +25,21 @@
     "Confidentialité : page détaillée (données, base légale, durées, prestataires, vos droits) ; signalements et rapports effacés automatiquement après 12 mois au plus ; rapports de plantage filtrés (aucun nom de fichier, texte, e-mail ni nombre).",
     "Couleurs en un clic dans tous les ateliers : le bouton applique la dernière couleur, la flèche ouvre une palette claire (thème, nuances, couleurs standard, récentes, code #RRGGBB) ; surligneur aux couleurs de Word, avec « Aucun surlignage ».",
     "PDF : surligner un texte sélectionné d'un clic (petite barre de couleurs), ou le copier.",
-    "PDF → Word, OpenDocument ou texte brut (« Enregistrer sous… » > Format), avec titres, listes, tableaux, couleurs et images ; « Modifier dans Texte » ; et un document Word ouvert dans l'atelier PDF devient un PDF (« Ouvrir dans l'atelier PDF » depuis Texte)."
+    "PDF → Word, OpenDocument ou texte brut (« Enregistrer sous… » > Format), avec titres, listes, tableaux, couleurs et images ; « Modifier dans Texte » ; et un document Word ouvert dans l'atelier PDF devient un PDF (« Ouvrir dans l'atelier PDF » depuis Texte).",
+    "Zoom au pincement à deux doigts dans les quatre ateliers (et pavé tactile, Ctrl + molette) : seul le document s'agrandit, le point sous les doigts reste en place ; le Tableur et la Présentation se zooment désormais aussi.",
+    "Recherche des commandes : Ctrl + K (ou « Commandes »), tapez ce que vous voulez faire et Entrée.",
+    "Sur téléphone : en-tête sur une seule ligne (les autres commandes sous « ⋯ »), texte ajusté à l'écran dans l'atelier Texte, diapositive à pleine largeur dans Présentation, fondu au bord des barres d'outils qui défilent.",
+    "Accueil : « Reprendre » montre vos derniers fichiers avec l'aperçu de leur première page.",
+    "Sur ordinateur : les boutons de l'en-tête affichent leur nom quand la place le permet.",
+    "L'atelier Diapos s'appelle désormais Présentation partout.",
+    "Mode sombre : l'écran d'activation est de nouveau lisible."
   ],
   "android": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-48/Plumelia.apk",
-    "sha256": "fb1757653740e5f94dc9f42c0f437f9ea6c2ee896c4f6cb6603f6aecf203f259"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-49/Plumelia.apk",
+    "sha256": "134c64130f6dc40359577e51900355a0bfd7b264dffc2ba59286ddb9f5e74690"
   },
   "windows": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-48/Plumelia-installation.exe",
-    "sha256": "09bce240b11bc7afefa30507f29b52a90054dd707a7fef21d57910b30a1ba003"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-49/Plumelia-installation.exe",
+    "sha256": "26dee16381626f637205cdc0c1162651ed9560447ce6bdedbabaf27aa1f2cf32"
   }
 }
