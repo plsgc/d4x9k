@@ -1,7 +1,7 @@
 {
   "version": "0.9.0-beta.1",
-  "build": 49,
-  "date": "2026-12-12",
+  "build": 53,
+  "date": "2026-12-13",
   "notes": [
     "Diapos : présentations complètes (rotation, groupes, tableaux, transitions, animations, mode orateur avec écran public), PowerPoint et OpenDocument, export PDF, images et vidéo.",
     "Tableur : hauteur des lignes, texte à la ligne, graphiques empilés, tableau croisé, PDF aux vraies polices.",
@@ -32,14 +32,16 @@
     "Accueil : « Reprendre » montre vos derniers fichiers avec l'aperçu de leur première page.",
     "Sur ordinateur : les boutons de l'en-tête affichent leur nom quand la place le permet.",
     "L'atelier Diapos s'appelle désormais Présentation partout.",
-    "Mode sombre : l'écran d'activation est de nouveau lisible."
+    "Mode sombre : l'écran d'activation est de nouveau lisible.",
+    "Enregistrer sur téléphone : corrigé dans l'appli Android (depuis un onglet, rien ne se passait) et dans le navigateur (après une conversion, comme PDF → Word, un bouton « Télécharger » ou « Partager… » apparaît).",
+    "Appli Android : imprimante « Plumelia PDF » dans le menu Imprimer de toutes les applis ; le document s'ouvre dans l'atelier PDF."
   ],
   "android": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-49/Plumelia.apk",
-    "sha256": "134c64130f6dc40359577e51900355a0bfd7b264dffc2ba59286ddb9f5e74690"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-53/Plumelia.apk",
+    "sha256": "62c0a664d3228dcae134659201524fc0aa5a26479be56b01f3c562d53b0a21e5"
   },
   "windows": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-49/Plumelia-installation.exe",
-    "sha256": "26dee16381626f637205cdc0c1162651ed9560447ce6bdedbabaf27aa1f2cf32"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-53/Plumelia-installation.exe",
+    "sha256": "f663560939b04eaab8789ef3083725306d9d19d12098c5645ddef3e850613799"
   }
 }
