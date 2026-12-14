@@ -1,6 +1,6 @@
 {
   "version": "0.9.0-beta.1",
-  "build": 56,
+  "build": 57,
   "date": "2026-12-14",
   "notes": [
     "Diapos : présentations complètes (rotation, groupes, tableaux, transitions, animations, mode orateur avec écran public), PowerPoint et OpenDocument, export PDF, images et vidéo.",
@@ -35,14 +35,16 @@
     "Mode sombre : l'écran d'activation est de nouveau lisible.",
     "Enregistrer sur téléphone : corrigé dans l'appli Android (depuis un onglet, rien ne se passait) et dans le navigateur (après une conversion, comme PDF → Word, un bouton « Télécharger » ou « Partager… » apparaît).",
     "Appli Android : imprimante « Plumelia PDF » dans le menu Imprimer de toutes les applis ; le document s'ouvre dans l'atelier PDF.",
-    "Correcteur d'orthographe et de grammaire dans les quatre ateliers : fautes soulignées pendant la frappe, suggestions d'un clic, vérification de tout le document (F7), dictionnaire personnel pour vos noms et vos marques. Tout reste sur l'appareil, même hors ligne."
+    "Correcteur d'orthographe et de grammaire dans les quatre ateliers : fautes soulignées pendant la frappe, suggestions d'un clic, vérification de tout le document (F7), dictionnaire personnel pour vos noms et vos marques. Tout reste sur l'appareil, même hors ligne.",
+    "En-tête et pied de page complets (atelier Texte) : plusieurs lignes, mise en forme et alignement comme un texte, logo, trois zones (gauche, centre, droite), numéro de page, nombre de pages, date ; option « rien sur la première page ». Repris à l'identique en PDF, Word et OpenDocument.",
+    "Règles comme dans Word (atelier Texte) : faites glisser les marges gauche, droite, haut et bas directement sur les règles, la page suit en direct. Quatre marges indépendantes, aussi dans Mise en page, et reprises en PDF, Word et OpenDocument."
   ],
   "android": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-56/Plumelia.apk",
-    "sha256": "80e0542491f64678ce66102fd73a707a9dabba05c2b5d19d3f9085e170292d41"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-57/Plumelia.apk",
+    "sha256": "9ffad61ab18941be8a3647250bf02cd38d505dd01c85aee937a2c47932aadb88"
   },
   "windows": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-56/Plumelia-installation.exe",
-    "sha256": "bebed9e6b1d5346ac0ebed506c8be58a0d2d3ee95886879d85cb298dbdfb0453"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-57/Plumelia-installation.exe",
+    "sha256": "a280c7d195e4daf3feb09d0cb6ecc66e594b2c18580c75e7e306989ce761e5c7"
   }
 }
