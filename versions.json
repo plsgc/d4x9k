@@ -1,7 +1,7 @@
 {
   "version": "0.9.0-beta.1",
-  "build": 53,
-  "date": "2026-12-13",
+  "build": 56,
+  "date": "2026-12-14",
   "notes": [
     "Diapos : présentations complètes (rotation, groupes, tableaux, transitions, animations, mode orateur avec écran public), PowerPoint et OpenDocument, export PDF, images et vidéo.",
     "Tableur : hauteur des lignes, texte à la ligne, graphiques empilés, tableau croisé, PDF aux vraies polices.",
@@ -34,14 +34,15 @@
     "L'atelier Diapos s'appelle désormais Présentation partout.",
     "Mode sombre : l'écran d'activation est de nouveau lisible.",
     "Enregistrer sur téléphone : corrigé dans l'appli Android (depuis un onglet, rien ne se passait) et dans le navigateur (après une conversion, comme PDF → Word, un bouton « Télécharger » ou « Partager… » apparaît).",
-    "Appli Android : imprimante « Plumelia PDF » dans le menu Imprimer de toutes les applis ; le document s'ouvre dans l'atelier PDF."
+    "Appli Android : imprimante « Plumelia PDF » dans le menu Imprimer de toutes les applis ; le document s'ouvre dans l'atelier PDF.",
+    "Correcteur d'orthographe et de grammaire dans les quatre ateliers : fautes soulignées pendant la frappe, suggestions d'un clic, vérification de tout le document (F7), dictionnaire personnel pour vos noms et vos marques. Tout reste sur l'appareil, même hors ligne."
   ],
   "android": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-53/Plumelia.apk",
-    "sha256": "62c0a664d3228dcae134659201524fc0aa5a26479be56b01f3c562d53b0a21e5"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-56/Plumelia.apk",
+    "sha256": "80e0542491f64678ce66102fd73a707a9dabba05c2b5d19d3f9085e170292d41"
   },
   "windows": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-53/Plumelia-installation.exe",
-    "sha256": "f663560939b04eaab8789ef3083725306d9d19d12098c5645ddef3e850613799"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-56/Plumelia-installation.exe",
+    "sha256": "bebed9e6b1d5346ac0ebed506c8be58a0d2d3ee95886879d85cb298dbdfb0453"
   }
 }
