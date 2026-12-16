@@ -1,7 +1,7 @@
 {
   "version": "0.9.0-beta.1",
-  "build": 60,
-  "date": "2026-12-15",
+  "build": 64,
+  "date": "2026-12-16",
   "notes": [
     "Diapos : présentations complètes (rotation, groupes, tableaux, transitions, animations, mode orateur avec écran public), PowerPoint et OpenDocument, export PDF, images et vidéo.",
     "Tableur : hauteur des lignes, texte à la ligne, graphiques empilés, tableau croisé, PDF aux vraies polices.",
@@ -41,11 +41,11 @@
     "Mode orateur sur plusieurs écrans : dans l'appli Windows, l'écran public s'ouvre bien dans sa propre fenêtre, en plein écran sur l'écran choisi. Avec trois écrans ou plus, le bouton « Écran du public » permet de choisir l'écran ; Plumelia le retient et y envoie la présentation dès le lancement du mode orateur."
   ],
   "android": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-60/Plumelia.apk",
-    "sha256": "fe44fe71b5319d475517843c4df0a9047d701b6b301b377e2c9c105a529231aa"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-64/Plumelia.apk",
+    "sha256": "5e51b8dbdb59fc6c85d976a9f4d37e499f16237efed559d5d1c488a355637d89"
   },
   "windows": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-60/Plumelia-installation.exe",
-    "sha256": "47cf3e521ec9aab57d2e6f13a2b843713f0151b1a0c1f07dbac3cdacd093f063"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-64/Plumelia-installation.exe",
+    "sha256": "67b2fd123453e17d1e40427d53a7411edbf225e269a5817069507f7cad51c39c"
   }
 }
