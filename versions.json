@@ -1,7 +1,7 @@
 {
   "version": "0.9.0-beta.1",
-  "build": 64,
-  "date": "2026-12-16",
+  "build": 67,
+  "date": "2026-12-17",
   "notes": [
     "Diapos : présentations complètes (rotation, groupes, tableaux, transitions, animations, mode orateur avec écran public), PowerPoint et OpenDocument, export PDF, images et vidéo.",
     "Tableur : hauteur des lignes, texte à la ligne, graphiques empilés, tableau croisé, PDF aux vraies polices.",
@@ -38,14 +38,21 @@
     "Correcteur d'orthographe et de grammaire dans les quatre ateliers : fautes soulignées pendant la frappe, suggestions d'un clic, vérification de tout le document (F7), dictionnaire personnel pour vos noms et vos marques. Tout reste sur l'appareil, même hors ligne.",
     "En-tête et pied de page complets (atelier Texte) : plusieurs lignes, mise en forme et alignement comme un texte, logo, trois zones (gauche, centre, droite), numéro de page, nombre de pages, date ; option « rien sur la première page ». Repris à l'identique en PDF, Word et OpenDocument.",
     "Règles comme dans Word (atelier Texte) : faites glisser les marges gauche, droite, haut et bas directement sur les règles, la page suit en direct. Quatre marges indépendantes, aussi dans Mise en page, et reprises en PDF, Word et OpenDocument.",
-    "Mode orateur sur plusieurs écrans : dans l'appli Windows, l'écran public s'ouvre bien dans sa propre fenêtre, en plein écran sur l'écran choisi. Avec trois écrans ou plus, le bouton « Écran du public » permet de choisir l'écran ; Plumelia le retient et y envoie la présentation dès le lancement du mode orateur."
+    "Mode orateur sur plusieurs écrans : dans l'appli Windows, l'écran public s'ouvre bien dans sa propre fenêtre, en plein écran sur l'écran choisi. Avec trois écrans ou plus, le bouton « Écran du public » permet de choisir l'écran ; Plumelia le retient et y envoie la présentation dès le lancement du mode orateur.",
+    "Signature numérique (PDF) : cachet discret et facultatif, relié au sceau, qui indique que le document est signé (signataire, date, format PAdES), en bas de la dernière ou de la première page ; dans Adobe Acrobat, un clic dessus ouvre le détail de la signature.",
+    "Plus proche de Microsoft Office : clic droit avec les commandes utiles à l'endroit touché, « Reproduire la mise en forme » (le pinceau) et les raccourcis clavier de Word et d'Excel, dans les ateliers Texte, Tableur et Présentation ; « Insérer un symbole » dans les trois.",
+    "Texte : correction automatique pendant la frappe (guillemets « », apostrophe, espaces avant ; : ! ?, majuscule en début de phrase, ©, —, listes automatiques), boîte « Paragraphe » (retraits, première ligne, espacement avant et après, paragraphes solidaires), Tab et Maj+Tab pour les listes à plusieurs niveaux et les tableaux, volet de navigation, retraits sur la règle, double-clic sur l'en-tête ou le pied pour le modifier, Ctrl+Z qui défait aussi les marges.",
+    "Tableur : Format de cellule (Ctrl+1), aide à la saisie des fonctions avec leurs arguments, fonctions financières (VPM, VA, VC, NPM, TAUX, VAN, TRI…), collage spécial (Ctrl+Alt+V), supprimer les doublons, convertir en colonnes, zone Nom pour aller à une case, figer les volets à la case choisie, séries de jours, de mois et de dates avec la poignée.",
+    "Présentation : 14 formes de plus (étoile, flèches pleines, bulle, losange, chevron…), pied de page avec date et numéro de diapositive, diapositives masquées pendant la présentation, trieuse de diapositives. Tout est repris dans PowerPoint et OpenDocument.",
+    "Atelier PDF plus proche d'Acrobat : volet des commentaires (réponses, résolu), rechercher et remplacer dans le texte du PDF, liens, clic droit et raccourcis d'Acrobat, signets organisés ; numérotation Bates, recadrage, page coupée en deux, document scindé, PDF à partir de photos redressées, champs de formulaire repérés tout seuls ; comparaison de deux versions, droits détaillés, export Excel et PowerPoint, vérification de l'accessibilité et archivage PDF/A-2b.",
+    "Nouvelles icônes de fichiers et d'ateliers, lisibles au premier regard : couleur franche par atelier et type de fichier écrit en grand (PDF, DOCX, XLSX, PPTX…), sur ordinateur comme sur téléphone."
   ],
   "android": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-64/Plumelia.apk",
-    "sha256": "5e51b8dbdb59fc6c85d976a9f4d37e499f16237efed559d5d1c488a355637d89"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-67/Plumelia.apk",
+    "sha256": "5161ae1fbd5ba04142cc6cd8bc14cc1add860493db133c56e81116b7a0e1534f"
   },
   "windows": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-64/Plumelia-installation.exe",
-    "sha256": "67b2fd123453e17d1e40427d53a7411edbf225e269a5817069507f7cad51c39c"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-67/Plumelia-installation.exe",
+    "sha256": "1ca3a46403ba1508e5d50d606ca99d7be4a839541aae9e27a93fc84d19ecf1f6"
   }
 }
