@@ -1,6 +1,6 @@
 {
   "version": "0.9.0-beta.1",
-  "build": 70,
+  "build": 72,
   "date": "2026-12-17",
   "notes": [
     "Diapos : présentations complètes (rotation, groupes, tableaux, transitions, animations, mode orateur avec écran public), PowerPoint et OpenDocument, export PDF, images et vidéo.",
@@ -45,14 +45,18 @@
     "Tableur : Format de cellule (Ctrl+1), aide à la saisie des fonctions avec leurs arguments, fonctions financières (VPM, VA, VC, NPM, TAUX, VAN, TRI…), collage spécial (Ctrl+Alt+V), supprimer les doublons, convertir en colonnes, zone Nom pour aller à une case, figer les volets à la case choisie, séries de jours, de mois et de dates avec la poignée.",
     "Présentation : 14 formes de plus (étoile, flèches pleines, bulle, losange, chevron…), pied de page avec date et numéro de diapositive, diapositives masquées pendant la présentation, trieuse de diapositives. Tout est repris dans PowerPoint et OpenDocument.",
     "Atelier PDF plus proche d'Acrobat : volet des commentaires (réponses, résolu), rechercher et remplacer dans le texte du PDF, liens, clic droit et raccourcis d'Acrobat, signets organisés ; numérotation Bates, recadrage, page coupée en deux, document scindé, PDF à partir de photos redressées, champs de formulaire repérés tout seuls ; comparaison de deux versions, droits détaillés, export Excel et PowerPoint, vérification de l'accessibilité et archivage PDF/A-2b.",
-    "Nouvelles icônes de fichiers et d'ateliers, lisibles au premier regard : couleur franche par atelier et type de fichier écrit en grand (PDF, DOCX, XLSX, PPTX…), sur ordinateur comme sur téléphone."
+    "Nouvelles icônes de fichiers et d'ateliers, lisibles au premier regard : couleur franche par atelier et type de fichier écrit en grand (PDF, DOCX, XLSX, PPTX…), sur ordinateur comme sur téléphone.",
+    "Présentation : les fichiers PowerPoint s'ouvrent bien plus fidèlement (graisses comme « SemiBold », 82 polices de la suite, marges des zones de texte, interlignes et espacements, puces, images recadrées) ; testé mot par mot sur une vraie présentation de 20 diapositives.",
+    "Texte et Tableur : la bibliothèque de polices de la suite (82 familles) partout, comme dans PDF et Présentation ; Tableur : choix de la police de chaque case, reprise des polices des fichiers Excel ; graisses comme « SemiBold » reconnues dans les fichiers Word et Excel.",
+    "Texte : les documents Word gardent leur mise en page (même nombre de pages, mêmes sauts de page que Word) : interligne de Word, format Lettre US, espacements, retraits des listes, crénage, encadrés et filets, tableaux sans bordures.",
+    "Tableur : les classeurs Excel s'affichent comme dans Excel : police Calibri, tailles de police, bordures côté par côté (traits moyens, épais, couleurs), couleurs du thème, texte calé en bas des cases."
   ],
   "android": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-70/Plumelia.apk",
-    "sha256": "f43d8b7f51e51a395d580c09e75852351da4753d25b2c3bf50cdc7158284222e"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-72/Plumelia.apk",
+    "sha256": "2a80fa9eef9cbf3f5036f86f8966cbcec4071d5a8178094f3f1f08af26b73262"
   },
   "windows": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-70/Plumelia-installation.exe",
-    "sha256": "ec2800e5cd3c90cc574d6d9d67f7e6917739325c6956e32715f483c7e1369925"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-72/Plumelia-installation.exe",
+    "sha256": "98ba8c681fd9f1a84d07ec824c345a67d5d9e29a13b58f3050fc57258eeb3cad"
   }
 }
