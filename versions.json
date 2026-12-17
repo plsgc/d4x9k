@@ -1,6 +1,6 @@
 {
   "version": "0.9.0-beta.1",
-  "build": 67,
+  "build": 70,
   "date": "2026-12-17",
   "notes": [
     "Diapos : présentations complètes (rotation, groupes, tableaux, transitions, animations, mode orateur avec écran public), PowerPoint et OpenDocument, export PDF, images et vidéo.",
@@ -48,11 +48,11 @@
     "Nouvelles icônes de fichiers et d'ateliers, lisibles au premier regard : couleur franche par atelier et type de fichier écrit en grand (PDF, DOCX, XLSX, PPTX…), sur ordinateur comme sur téléphone."
   ],
   "android": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-67/Plumelia.apk",
-    "sha256": "5161ae1fbd5ba04142cc6cd8bc14cc1add860493db133c56e81116b7a0e1534f"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-70/Plumelia.apk",
+    "sha256": "f43d8b7f51e51a395d580c09e75852351da4753d25b2c3bf50cdc7158284222e"
   },
   "windows": {
-    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-67/Plumelia-installation.exe",
-    "sha256": "1ca3a46403ba1508e5d50d606ca99d7be4a839541aae9e27a93fc84d19ecf1f6"
+    "url": "https://github.com/plsgc/d4x9k/releases/download/v0.9.0-beta.1-70/Plumelia-installation.exe",
+    "sha256": "ec2800e5cd3c90cc574d6d9d67f7e6917739325c6956e32715f483c7e1369925"
   }
 }
